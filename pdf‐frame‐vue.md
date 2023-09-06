@@ -1,6 +1,6 @@
 # pdf-frame-vue
 
-pdf-frame-vue adopts vuejs Custom Renderer Technique, thereby leveraging template engine and reactivity capabilities. 
+pdf-frame-vue adopts vuejs custom renderer technique, thereby leveraging template engine and reactivity capabilities. 
 
 ## Harnessing Vue's Template Engine:
 
