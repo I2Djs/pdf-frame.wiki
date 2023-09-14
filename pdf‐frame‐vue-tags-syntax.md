@@ -1,5 +1,3 @@
-# pdf-frame-vue tags syntax
-
 ## Table of Contents
 
 - [pdfFrame Element](#pdfFrame-element)
@@ -20,7 +18,7 @@
 
 ## <a name="pdfFrame-element"></a> pdfFrame Element
 
-The pdfFrame element is the main container for PDF content. It accepts attributes for defining various properties:
+The pdfFrame is the main container element. It defines the output context along with  attributes such as type, width, height:
 
 ```html
 <pdfFrame type="pdf" width="595" height="841"></pdf-frame>
