@@ -1,3 +1,5 @@
+PDF-Frame provides a set of predefined elements to define geometrical shapes and content in an easy and intuitive way. Below are the list of primitive and abstract elements supported by pdf-frame.
+
 ## Table of Contents
 
 - [pdfFrame Element](#pdfFrame-element)
