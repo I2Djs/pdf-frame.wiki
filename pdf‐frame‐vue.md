@@ -39,11 +39,15 @@ sample pdf-frame template.
     </i-page> 
 </pdfFrame>
 ```
+For more details on Tags and reusable templates refer to below links : 
+* [Reusable Templates](https://github.com/I2Djs/pdf-frame/wiki/i%E2%80%90page%E2%80%90template)
+* [Supported Tags](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-tags)
+
 ## Why pdf-frame-vue?
 
 pdf-frame-vue adopts vuejs custom renderer technique, thereby leveraging template engine, reactivity, and component capabilities. 
 
-### Harnessing Vue's Template Engine:
+### Harnessing Vue's Templates Engine:
 
 * **Declarative Syntax**: pdf-frame-vue templates use HTML-like syntax, allowing developers to express complex rendering logic in a simple and readable way.
 * **Dynamic Content**: Through directives, expressions, and bindings, pdf-frame-vue templates can render content based on dynamic data. With pdf-frame, this means the ability to create dynamic PDF content.
