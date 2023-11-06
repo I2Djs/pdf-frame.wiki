@@ -1,4 +1,4 @@
-PDF-Frame component for Vuejs Framework. It implements vuejs custom renderer, thereby leveraging template engine and reactivity capabilities.
+A vue.js pdf-frame component for rendering PDF/Canvas graphics on web. It supports an intuitive HTML-based syntax and semantics to define graphics, making it simple and easy for users to create and manage graphical content. It implements vuejs custom renderer, thereby leveraging template engine and reactivity capabilities.
 
 ## Installation
 
