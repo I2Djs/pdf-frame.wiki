@@ -45,7 +45,7 @@ For more details on Tags and reusable templates refer to below links :
 
 ## Why pdf-frame-vue?
 
-pdf-frame-vue adopts vuejs custom renderer technique, thereby leveraging template engine, reactivity, and component capabilities. 
+pdf-frame-vue utilizes the custom renderer approach of Vue.js, thus harnessing the framework's templating engine, reactivity system, and component-based architecture.
 
 ### Harnessing Vue's Templates Engine:
 
