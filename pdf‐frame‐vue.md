@@ -39,9 +39,13 @@ sample pdf-frame template.
     </i-page> 
 </pdfFrame>
 ```
-For more details on Tags and reusable templates refer to below links : 
-* [Reusable Templates](https://github.com/I2Djs/pdf-frame/wiki/i%E2%80%90page%E2%80%90template)
+For more details on Tags and config attributes : 
 * [Supported Tags](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-tags)
+* [Reusable Templates](https://github.com/I2Djs/pdf-frame/wiki/i%E2%80%90page%E2%80%90template)
+* [PDF Configurations](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Configurations)
+* [canvas Configurations](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Configurations)
+* [Attributes and Styles](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Attributes-&-Styles)
+* [Hooks and Events](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Hooks-and-Events)
 
 ## Why pdf-frame-vue?
 
