@@ -37,11 +37,11 @@ config: {
 Setting Meta data to the PDF. 
 ```Javascript
 info: {
-	title: <string>.  Title of the PDF document
-	author: <string>.  Author of the PDF document
-	subject: <string>. Subject of the PDF
-	keywords: <string>. PDF keywords
-	creationDate: <string>. Creation Date Time
+	title: <string>.  // Title of the PDF document
+	author: <string>.  // Author of the PDF document
+	subject: <string>. // Subject of the PDF
+	keywords: <string>. // PDF keywords
+	creationDate: <string>. // Creation Date Time
     }
 ```
 
