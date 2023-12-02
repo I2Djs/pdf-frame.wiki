@@ -13,27 +13,41 @@ PDF configurations:
 ```
 
 ```Javascript
-height: <number>
-width: <number>
-config:
-	margin: <number>
-	margins: {
-		top: <number>
-		bottom: <number>
-		left: <number>
-		right: <number>
-	}
-	defaultFont: <string>
-	fontRegister: {
-		fontName: <font Path>
-	}
-info:
-	title: <string>
-	author: <string>
-	subject: <string>
-	keywords: <string>
-	creationDate: <string>
-encryption:
-	userPassword: <string>
+height: <number>.  // Height of the PDF in pixel
+width: <number>.  // Width of the PDF in pixel
+```
 
+Config object supports the following attributes. These configurations are applied across all PDF pages.
+```Javascript
+config: {
+	margin: <number>. // Page margin in pixel
+	margins: {
+		top: <number>. // Page top margin in pixel
+		bottom: <number>. // Page bottom margin in pixel
+		left: <number>. // Page left margin in pixel
+		right: <number>. // Page right margin in pixel
+	}
+	defaultFont: <string>. //default font
+	fontRegister: {
+		fontName: <font Path> 
+	}
+    }
+```
+
+Setting Meta data to the PDF. 
+```Javascript
+info: {
+	title: <string>.  Title of the PDF document
+	author: <string>.  Author of the PDF document
+	subject: <string>. Subject of the PDF
+	keywords: <string>. PDF keywords
+	creationDate: <string>. Creation Date Time
+    }
+```
+
+Enabling encryption to the PDF document.
+```Javascript
+encryption: {
+	userPassword: <string>
+    }
 ```
