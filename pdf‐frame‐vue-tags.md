@@ -21,10 +21,16 @@ PDF-Frame provides a set of predefined elements to define geometrical shapes and
 
 ## <a name="pdfFrame-element"></a> pdfFrame Element
 
-The pdfFrame is the main container element. It defines the output context along with  attributes such as type, width, height:
+The pdfFrame is the main container element. It defines the output context and other configurations of the output context such as type, width, height, configurations, hooks:
 
+For PDF: 
 ```html
-<pdfFrame type="pdf" width="595" height="841"></pdf-frame>
+<pdfFrame type="pdf" width="595" height="841" :config="{}" :info="{}" :encryption="{}" @on-ready="callback"  @on-update="callback" @on-resize="callback"></pdf-frame>
+```
+
+For Canvas: 
+```html
+<pdfFrame type="canvas" width="595"<optional> height="841"<optional> @on-ready="callback"  @on-update="callback" @on-resize="callback"></pdf-frame>
 ```
 
 ## <a name="supported-elements"></a> Supported Elements
