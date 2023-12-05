@@ -1,6 +1,6 @@
 PDF-Frame-vue supports wide range of configurations for PDF and Canvas requirements.
 
-PDF configurations:
+## PDF configurations:
 
 ```Javascript
 <pdfFrame 
@@ -34,7 +34,7 @@ config: {
     }
 ```
 
-Setting Meta data to the PDF. 
+Setting Metadata to the PDF. 
 ```Javascript
 info: {
 	title: <string>.  // Title of the PDF document
@@ -50,4 +50,14 @@ Enabling encryption to the PDF document.
 encryption: {
 	userPassword: <string>
     }
+```
+
+## Canvas configurations:
+
+```Javascript
+<pdfFrame 
+       type="pdf" 
+       width="595" 
+       height="841" 
+       :config="{}">
 ```
