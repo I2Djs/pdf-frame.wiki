@@ -57,7 +57,8 @@ encryption: {
 ```Javascript
 <pdfFrame 
        type="pdf" 
-       width="595" 
-       height="841" 
-       :config="{}">
+       width="595"  // Optional. if not set, parent height, and width will be considered.
+       height="841" // Optional. if not set, parent height, and width will be considered.
+       :config="{}" 
+>
 ```
