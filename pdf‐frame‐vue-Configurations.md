@@ -1,5 +1,3 @@
-# PDF-Frame-Vue Configuration
-
 PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas rendering.
 
 ## PDF Configurations
