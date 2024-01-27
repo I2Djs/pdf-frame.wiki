@@ -1,6 +1,10 @@
-PDF-Frame-vue supports wide range of configurations for PDF and Canvas requirements.
+# PDF-Frame-Vue Configuration
 
-## PDF configurations:
+PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas rendering.
+
+## PDF Configurations
+
+Below is an example of how to configure `pdfFrame` component:
 
 ```Javascript
 <pdfFrame 
@@ -12,12 +16,14 @@ PDF-Frame-vue supports wide range of configurations for PDF and Canvas requireme
        :encryption= "{}"  >
 ```
 
-```Javascript
-height: <number>.  // Height of the PDF in pixel
-width: <number>.  // Width of the PDF in pixel
-```
+## PDF Size
 
-Config object supports the following attributes. These configurations are applied across all PDF pages.
+* height: The height of the PDF in pixels.
+* width: The width of the PDF in pixels.
+
+
+## Config Object:
+The config object allows for global PDF settings across all pages:
 ```Javascript
 config: {
 	margin: <number>. // Page margin in pixel
@@ -34,7 +40,8 @@ config: {
     }
 ```
 
-Setting Metadata to the PDF. 
+## Metadata:
+You can set the metadata for the PDF document as follows:
 ```Javascript
 info: {
 	title: <string>.  // Title of the PDF document
@@ -44,19 +51,20 @@ info: {
 	creationDate: <string>. // Creation Date Time
     }
 ```
-
-Enabling encryption to the PDF document.
+## Encryption
+To enable PDF encryption:
 ```Javascript
 encryption: {
 	userPassword: <string>
     }
 ```
 
-## Canvas configurations:
+## Canvas Configurations
+For configuring Canvas within the pdfFrame component:
 
 ```Javascript
 <pdfFrame 
-       type="pdf" 
+       type="canvas" 
        width="595"  // Optional. if not set, parent height, and width will be considered.
        height="841" // Optional. if not set, parent height, and width will be considered.
        :config="{}" 
