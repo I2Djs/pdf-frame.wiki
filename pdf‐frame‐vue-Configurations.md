@@ -14,13 +14,13 @@ Below is an example of how to configure `pdfFrame` component:
        :encryption= "{}"  >
 ```
 
-## PDF Size
+### PDF Size
 
 * height: The height of the PDF in pixels.
 * width: The width of the PDF in pixels.
 
 
-## Config Object:
+### Config Object:
 The config object allows for global PDF settings across all pages:
 ```Javascript
 config: {
@@ -38,7 +38,7 @@ config: {
     }
 ```
 
-## Metadata:
+### Metadata:
 You can set the metadata for the PDF document as follows:
 ```Javascript
 info: {
@@ -49,7 +49,7 @@ info: {
 	creationDate: <string>. // Creation Date Time
     }
 ```
-## Encryption
+### Encryption
 To enable PDF encryption:
 ```Javascript
 encryption: {
