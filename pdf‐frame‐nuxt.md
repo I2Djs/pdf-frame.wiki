@@ -1,5 +1,3 @@
-# pdf-frame-nuxt 
-
 pdf-frame-nuxt is a Nuxt 3 module , enabling the rendering of PDF and Canvas graphics within Nuxt applications. This module offers a straightforward Template-based syntax and semantics, streamlining the process of generating and managing graphical content. Utilizing the capabilities of the i2djs framework, PDF-Frame-Vue facilitates the production of graphical outputs in both PDF and Canvas formats.
 
 ## Quick Setup
