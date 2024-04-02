@@ -30,12 +30,12 @@ The config object allows for global PDF settings across all pages:
 config: {
 	margin: <number>. // Page margin in pixel
 	margins: {
-		top: <number>. // Page top margin in pixel
-		bottom: <number>. // Page bottom margin in pixel
-		left: <number>. // Page left margin in pixel
-		right: <number>. // Page right margin in pixel
+		top: <number>    // Page top margin in pixel
+		bottom: <number> // Page bottom margin in pixel
+		left: <number>   // Page left margin in pixel
+		right: <number>  // Page right margin in pixel
 	}
-	defaultFont: <string>. //default font
+	defaultFont: <string>  //default font
 	fontRegister: {
 		fontName: <font Path> 
 	}
@@ -46,11 +46,11 @@ config: {
 You can set the metadata for the PDF document as follows:
 ```Javascript
 info: {
-	title: <string>.  // Title of the PDF document
-	author: <string>.  // Author of the PDF document
-	subject: <string>. // Subject of the PDF
-	keywords: <string>. // PDF keywords
-	creationDate: <string>. // Creation Date Time
+	title: <string>   // Title of the PDF document
+	author: <string>   // Author of the PDF document
+	subject: <string>  // Subject of the PDF
+	keywords: <string>  // PDF keywords
+	creationDate: <string>  // Creation Date Time
     }
 ```
 ### Encryption
