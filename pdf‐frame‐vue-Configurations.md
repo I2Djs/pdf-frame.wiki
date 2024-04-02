@@ -6,18 +6,22 @@ Below is an example of how to configure `pdfFrame` component:
 
 ```Javascript
 <pdfFrame 
-       type="pdf" 
-       width="595" 
-       height="841" 
-       :config="{}"
-       :info="{}"
-       :encryption= "{}"  >
+       type="pdf || canvas" 
+       width="<number>" 
+       height="<number>" 
+       :config="<object>"
+       :info="<object>"
+       :encryption= "<object>"
+       :autoPagination="<boolean>"
+  >
 ```
 
 ### PDF Size
 
-* height: The height of the PDF in pixels.
-* width: The width of the PDF in pixels.
+These are optional parameters. If set, pages will be rendered as per specified size. Else it will take parent containers dimension. This properties are applicable for Canvas context as well.
+
+* `height: <number>` The height of the PDF in pixels.
+* `width: <number>` The width of the PDF in pixels.
 
 
 ### Config Object:
@@ -56,6 +60,12 @@ encryption: {
 	userPassword: <string>
     }
 ```
+
+### autoPagination
+Boolean flag to Enable / Disable auto pagination. Default: `true`
+
+
+
 
 ## Canvas Configurations
 For configuring Canvas within the pdfFrame component:
