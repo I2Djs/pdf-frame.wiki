@@ -16,19 +16,21 @@ Below are the hooks which are supported.
 
 
 ## Events
-pdfFrame supports a wide range of events on element tags. These events apply to the Canvas context alone, not PDF context.
+pdfFrame supports a wide range of events on element tags. Events can be attached to the element via vuejs directives '@','v-on'. These events apply to the Canvas context alone, not PDF context. 
 
 ### Usage:
 
 ``` Javascript
-<i-rect :event="{
-  click: function (event) {
-     console.log(this)
-  },
-  mousemove: function (event) {
-     console.log(this)
-  }
-}">
+<i-rect 
+     @click="clickHndlr"
+     @mousemove="mousemoveHndlr">
+</i-rect>
+```
+
+``` Javascript
+<i-rect 
+     v-on:click="clickHndlr"
+     v-on:mousemove="mousemoveHndlr">
 </i-rect>
 ```
 
