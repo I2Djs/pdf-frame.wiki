@@ -10,9 +10,9 @@ Below is an example of how to configure `pdfFrame` component:
        width="<number>" 
        height="<number>" 
        :config="<object>"
-       :info="<object>"
-       :encryption= "<object>"
-       :autoPagination="<boolean>"
+       :info="<object>"               // Applicable for PDF context
+       :encryption= "<object>"        // Applicable for PDF context
+       :autoPagination="<boolean>"    // Applicable for PDF context
   >
 ```
 
