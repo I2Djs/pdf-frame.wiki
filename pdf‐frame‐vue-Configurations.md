@@ -1,24 +1,38 @@
-PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas rendering.
-
-## PDF Configurations
-
-Below is an example of how to configure `pdfFrame` component:
+PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas rendering. Below is the sample configuration of `pdfFrame` component:
 
 ```Javascript
 <pdfFrame 
        type="pdf || canvas" 
-       width="<number>" 
-       height="<number>" 
-       :config="<object>"
+       width="<number>"               // Optional; if not set, parent container width and height will be inherited.
+       height="<number>"              // Optional; if not set, parent container width and height will be inherited.
+       :config="<object>".            // Config varies between PDF and canvas context   
        :info="<object>"               // Applicable for PDF context
        :encryption= "<object>"        // Applicable for PDF context
        :autoPagination="<boolean>"    // Applicable for PDF context
+       
+       :setCtxClear="<function>"       // Applicable for Canvas context. 
+       :needOnUpdated="<boolean>"      // Flag to enable the onUdpated event hook; only on setting this prop to true, onUpdated event will be emitted.
+
+       //Hooks - applicable for both Canvas and PDF contexts
+       @on-Updated="<function>"
+       @on-ready="<function>"
+       @on-resize="<function>"
+
+       //Events - applicable for Canvas context
+        @mouseover="<function>"
+        @mouseup="<function>"
+        @mousein="<function>"
+        @mouseout="<function>"
+       // Check events page for all supported events
   >
 ```
 
+
+## PDF Configurations
+
 ### PDF Size
 
-These are optional parameters. If set, pages will be rendered as per specified size. Else it will take parent containers dimension. This properties are applicable for Canvas context as well.
+These parameters are optional. When specified, pages will render according to the given size; otherwise, they will adopt the dimensions of the parent container. These settings also apply to the Canvas context.
 
 * `height: <number>` The height of the PDF in pixels.
 * `width: <number>` The width of the PDF in pixels.
@@ -65,8 +79,6 @@ encryption: {
 Boolean flag to Enable / Disable auto pagination. Default: `true`
 
 
-
-
 ## Canvas Configurations
 For configuring Canvas within the pdfFrame component:
 
@@ -78,3 +90,33 @@ For configuring Canvas within the pdfFrame component:
        :config="{}" 
 >
 ```
+
+### Canvas Size
+
+These parameters are optional. When specified, pages will render according to the given size; otherwise, they will adopt the dimensions of the parent container.
+
+* `height: <number>` The height of the Canvas in pixels.
+* `width: <number>` The width of the Canvas in pixels.
+
+
+### Config Object:
+  This config will be passed as it is while getting the canvas 2d context. All the canvas context attributes can be specified as part of this config.
+```Javascript
+config: {
+	alpha: true      // example
+    }
+```
+
+
+### setCtxClear:
+This property is of type Function and is invoked just before the rendering process begins. It enables custom preparatory actions, such as setting up initial canvas states, executing custom drawing operations, or clearing previous renderings, among other tasks.
+Example:
+```Javascript
+   setCtxClearMethod(ctx) {
+      // Clear the canvas
+      ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+    }
+```
+
+
+
