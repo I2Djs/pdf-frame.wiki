@@ -15,6 +15,22 @@ import pdfFrame from "@i2d/pdf-frame-vue";
 createApp(App).component("pdfFrame", pdfFrame)
 ```
 
+## Config 
+Include the below config in vite.config.js
+``` Javascript
+defineConfig({
+  plugins: [
+    vue({
+      template: {
+        compilerOptions: {
+          isCustomElement: (tag) => tag.includes('i-')
+        }
+      }
+    })]
+})
+```
+
+
 ## Usage
 sample pdf-frame template.
 
