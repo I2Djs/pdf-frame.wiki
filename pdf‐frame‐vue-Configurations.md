@@ -2,7 +2,7 @@ PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas re
 
 ```Javascript
 <pdfFrame 
-       type="pdf || canvas" 
+       type="pdf || canvas || pdf-blob" 
        width="<number>"               // Optional; if not set, parent container width and height will be inherited.
        height="<number>"              // Optional; if not set, parent container width and height will be inherited.
        :config="<object>".            // Config varies between PDF and canvas context   
@@ -14,7 +14,7 @@ PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas re
        :needOnUpdated="<boolean>"      // Flag to enable the onUdpated event hook; only on setting this prop to true, onUpdated event will be emitted.
 
        //Hooks - applicable for both Canvas and PDF contexts
-       @on-Updated="<function>"
+       @on-updated="<function>"
        @on-ready="<function>"
        @on-resize="<function>"
 
