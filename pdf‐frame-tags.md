@@ -18,6 +18,8 @@ PDF-Frame provides a set of predefined elements to define geometrical shapes and
     - [i-image](#i-image)
     - [i-linearGradient](#i-linearGradient)
     - [i-radialGradient](#i-radialGradient)
+    - [i-animate](#i-animate)
+    - [i-animatepath](#i-animatepath)
 
 ## <a name="pdfFrame-element"></a> pdfFrame Element
 
