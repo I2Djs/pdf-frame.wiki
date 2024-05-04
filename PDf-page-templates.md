@@ -1,3 +1,5 @@
+# i-page-template
+
 The i-page-template element in the pdfFrame syntax is a powerful and flexible component for defining reusable page layouts and styles. It's a key feature for managing consistent designs across multiple pages within a PDF document.
 
 ## Definition and Usage
