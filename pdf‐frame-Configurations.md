@@ -1,4 +1,4 @@
-PDF-Frame-vue supports a wide range of configurations for both PDF and Canvas rendering. Below is the sample configuration of `pdfFrame` component:
+PDF-Frame supports a wide range of configurations for both PDF and Canvas rendering. Below is the sample configuration of `pdfFrame` component:
 
 ```Javascript
 <pdfFrame 
