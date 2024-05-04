@@ -2,7 +2,7 @@ The PDF-Frame-Vue template provides a dynamic and expressive way to define PDF/C
 
 The template utilizes Vue.js expressions syntax for defining attributes, styles, and events.
 
-**Attributes**
+### Attributes
 
 ``` Javascript
 # Static
@@ -18,7 +18,7 @@ id="elementId"
 }"
 ```
 
-**Styles:**
+### Styles
 
 The style attribute is an object with a set of style properties applied to the graphical elements.
 Style properties include fill, stroke, opacity, lineWidth, dashline, among others.
