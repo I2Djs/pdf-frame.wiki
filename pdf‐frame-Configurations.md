@@ -28,11 +28,11 @@ PDF-Frame supports a wide range of configurations for both PDF and Canvas render
 ```
 
 
-## PDF Configurations
+## PDF Configuration
 
 ### PDF Size
 
-These parameters are optional. When specified, pages will render according to the given size; otherwise, they will adopt the dimensions of the parent container. These settings also apply to the Canvas context.
+These parameters are optional. When specified, pages will be rendered according to the specified size; otherwise, they will adopt the dimension of the parent container. This setting applies to the Canvas context too.
 
 * `height: <number>` The height of the PDF in pixels.
 * `width: <number>` The width of the PDF in pixels.
@@ -79,8 +79,7 @@ encryption: {
 Boolean flag to Enable / Disable auto pagination. Default: `true`
 
 
-## Canvas Configurations
-For configuring Canvas within the pdfFrame component:
+## Canvas Configuration
 
 ```Javascript
 <pdfFrame 
