@@ -1,4 +1,4 @@
-The PDF-Frame-Vue template provides a dynamic and expressive way to define PDF/Canvas graphical content using Vue.js expressions. Let's delve into its key features:
+The PDF-Frame template provides a dynamic and expressive way to define PDF/Canvas graphical content using Vue.js expressions. Let's delve into its key features:
 
 The template utilizes Vue.js expressions syntax for defining attributes, styles, and events.
 
