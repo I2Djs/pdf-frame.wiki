@@ -8,7 +8,7 @@ The template utilizes Vue.js expressions syntax for defining attributes, styles,
 # Static
 id="elementId"
 
-# Expressions Syntax
+# Expression Syntax
 :x="120"
 :y="Math.sin(n * 0.4) * 50"
 
@@ -24,6 +24,7 @@ The style attribute is an object with style properties applied to the graphical 
 Style properties include fill, stroke, opacity, lineWidth, dashline, among others.
 
 ``` Javascript
+# Expression Syntax
 :style="{
           fill: 'hsl(' + ((n * 5) % 360) + ',100%,50%)',
           opacity: Math.sin(n * 0.4) + 1 + 0.1,
