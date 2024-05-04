@@ -20,8 +20,9 @@ id="elementId"
 
 ### Styles
 
-The style attribute is an object with a set of style properties applied to the graphical elements.
+The style attribute is an object with style properties applied to the graphical elements.
 Style properties include fill, stroke, opacity, lineWidth, dashline, among others.
+
 ``` Javascript
 :style="{
           fill: 'hsl(' + ((n * 5) % 360) + ',100%,50%)',
