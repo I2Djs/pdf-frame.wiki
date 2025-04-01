@@ -81,7 +81,7 @@ defineConfig({
 ```
 
 For more details on Tags and configurations : 
-* [Supported Tags](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-tags)
+* [Supported Tags](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame-tags)
 * [Reusable Templates](https://github.com/I2Djs/pdf-frame/wiki/i%E2%80%90page%E2%80%90template)
 * [PDF Configurations](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Configurations)
 * [canvas Configurations](https://github.com/I2Djs/pdf-frame/wiki/pdf%E2%80%90frame%E2%80%90vue-Configurations)
